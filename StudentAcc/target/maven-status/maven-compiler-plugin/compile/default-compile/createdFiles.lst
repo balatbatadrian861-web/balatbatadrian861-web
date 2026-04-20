@@ -1,0 +1,7 @@
+com\mycompany\studentacc\StudentAcc.class
+com\mycompany\studentacc\ConnectXamppSQL.class
+com\mycompany\studentacc\ConnectXamppSQL$InsertBuilder.class
+com\mycompany\studentacc\frmLogin$2.class
+com\mycompany\studentacc\frmLogin$1.class
+com\mycompany\studentacc\frmLogin.class
+com\mycompany\studentacc\ConnectXamppSQL$UpdateBuilder.class
